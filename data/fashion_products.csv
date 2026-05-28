@@ -1,0 +1,37 @@
+product_id,product_name,brand,category,sub_category,gender,color,fabric,season,usage,price,discount_percent,rating,reviews,description
+FP001,Urban Denim Jacket,StyleStreet,Clothing,Jackets,Men,Blue,Denim,Winter,Casual,2499,20,4.4,318,Regular fit denim jacket with button closure and streetwear styling
+FP002,Slim Fit Chinos,MetroWear,Clothing,Trousers,Men,Beige,Cotton,All Season,Smart Casual,1899,15,4.2,205,Stretch cotton chinos suitable for office wear and weekend outings
+FP003,Classic Oxford Shirt,MetroWear,Clothing,Shirts,Men,White,Cotton,All Season,Formal,1599,10,4.3,412,Crisp oxford shirt with a clean collar for formal and business looks
+FP004,Graphic Oversized Tee,StyleStreet,Clothing,T-Shirts,Unisex,Black,Cotton,Summer,Casual,899,25,4.1,189,Oversized cotton t-shirt with bold graphic print for casual styling
+FP005,Performance Running Shoes,FitRun,Footwear,Sneakers,Unisex,Grey,Mesh,All Season,Sports,3999,30,4.5,928,Lightweight running shoes with breathable mesh and cushioned sole
+FP006,Minimal White Sneakers,StepMode,Footwear,Sneakers,Unisex,White,Synthetic Leather,All Season,Casual,2999,18,4.6,764,Low-top white sneakers with minimal design for daily outfits
+FP007,Leather Office Loafers,StepMode,Footwear,Loafers,Men,Brown,Leather,All Season,Formal,3499,12,4.2,144,Polished leather loafers for office and business occasions
+FP008,Floral A-Line Dress,TrendAura,Clothing,Dresses,Women,Pink,Rayon,Summer,Party,2299,22,4.4,356,Floral printed A-line dress with soft drape and party-ready look
+FP009,Satin Evening Dress,LuxeLane,Clothing,Dresses,Women,Maroon,Satin,All Season,Party,4999,28,4.7,221,Satin midi dress with elegant finish for evening events
+FP010,High Waist Skinny Jeans,TrendAura,Clothing,Jeans,Women,Dark Blue,Denim,All Season,Casual,2199,16,4.3,487,High waist skinny jeans with stretch denim and clean wash
+FP011,Cropped Hoodie,StyleStreet,Clothing,Hoodies,Women,Lavender,Fleece,Winter,Casual,1999,20,4.5,299,Cropped fleece hoodie with relaxed fit for winter street style
+FP012,Relaxed Joggers,FitRun,Clothing,Joggers,Unisex,Charcoal,Polyester,All Season,Sports,1699,18,4.2,377,Relaxed joggers with elastic waist for gym travel and lounging
+FP013,Yoga Training Leggings,FitRun,Clothing,Leggings,Women,Black,Spandex,All Season,Sports,1499,24,4.6,838,High stretch training leggings with moisture control for workouts
+FP014,Breathable Sports Tee,FitRun,Clothing,T-Shirts,Men,Navy,Polyester,Summer,Sports,999,20,4.1,510,Quick dry sports t-shirt for running training and outdoor sessions
+FP015,Quilted Puffer Jacket,NorthPeak,Clothing,Jackets,Women,Olive,Nylon,Winter,Casual,4499,35,4.5,186,Quilted puffer jacket with warm insulation for cold weather
+FP016,Wool Blend Overcoat,LuxeLane,Clothing,Coats,Men,Camel,Wool,Winter,Formal,6999,30,4.6,96,Wool blend overcoat with tailored fit for premium winter outfits
+FP017,Cotton Kurta Set,EthnicNest,Clothing,Ethnic Wear,Women,Yellow,Cotton,Summer,Festive,2799,19,4.4,642,Printed cotton kurta set with comfortable fit for festive occasions
+FP018,Embroidered Nehru Jacket,EthnicNest,Clothing,Ethnic Wear,Men,Navy,Silk Blend,All Season,Festive,3299,14,4.3,158,Embroidered Nehru jacket for weddings festivals and cultural events
+FP019,Canvas Tote Bag,BagWorks,Accessories,Bags,Women,Natural,Canvas,All Season,Casual,1199,10,4.2,264,Spacious canvas tote bag for college office and daily shopping
+FP020,Structured Laptop Backpack,BagWorks,Accessories,Bags,Unisex,Black,Nylon,All Season,Work,2499,21,4.5,731,Structured laptop backpack with organizer pockets and water resistant fabric
+FP021,Round Metal Sunglasses,SunHive,Accessories,Sunglasses,Unisex,Gold,Metal,Summer,Casual,1399,26,4.1,174,Round metal sunglasses with UV protection for sunny day styling
+FP022,Leather Strap Watch,TimeCraft,Accessories,Watches,Men,Brown,Leather,All Season,Formal,3999,17,4.4,286,Analog watch with leather strap for formal and business outfits
+FP023,Rose Gold Bracelet Watch,TimeCraft,Accessories,Watches,Women,Rose Gold,Stainless Steel,All Season,Party,4499,25,4.5,194,Rose gold watch with bracelet strap for dressy occasions
+FP024,Printed Summer Skirt,TrendAura,Clothing,Skirts,Women,Green,Rayon,Summer,Casual,1499,18,4.2,233,Printed flowy skirt with elastic waist for summer casual looks
+FP025,Check Casual Shirt,StyleStreet,Clothing,Shirts,Men,Red,Cotton,All Season,Casual,1299,22,4.0,352,Check pattern casual shirt with breathable cotton fabric
+FP026,Formal Pencil Skirt,MetroWear,Clothing,Skirts,Women,Black,Polyester,All Season,Formal,1899,13,4.1,119,Formal pencil skirt with neat silhouette for office wear
+FP027,Platform Sandals,StepMode,Footwear,Sandals,Women,Tan,Faux Leather,Summer,Casual,1799,20,4.3,428,Platform sandals with cushioned footbed for summer daily wear
+FP028,Trail Hiking Shoes,NorthPeak,Footwear,Sports Shoes,Men,Olive,Synthetic Mesh,All Season,Outdoor,4599,27,4.4,306,Durable hiking shoes with grip sole for trails and outdoor travel
+FP029,Premium Silk Saree,EthnicNest,Clothing,Sarees,Women,Red,Silk,All Season,Festive,7999,32,4.8,87,Premium silk saree with rich border for weddings and festive events
+FP030,Linen Resort Shirt,CoastClub,Clothing,Shirts,Men,Aqua,Linen,Summer,Vacation,1999,16,4.3,208,Lightweight linen shirt for beach vacations and relaxed summer outfits
+FP031,Linen Wide Leg Pants,CoastClub,Clothing,Trousers,Women,White,Linen,Summer,Vacation,2299,18,4.4,167,Wide leg linen pants with breathable fabric for resort wear
+FP032,Polo Collar T-Shirt,MetroWear,Clothing,T-Shirts,Men,Green,Cotton,All Season,Smart Casual,1199,12,4.2,390,Polo t-shirt with soft cotton fabric for smart casual styling
+FP033,Ankle Length Boots,StepMode,Footwear,Boots,Women,Black,Faux Leather,Winter,Party,3599,23,4.5,274,Ankle length boots with block heel for winter party outfits
+FP034,Knitted Cardigan,NorthPeak,Clothing,Sweaters,Women,Cream,Acrylic,Winter,Casual,2499,20,4.3,226,Soft knitted cardigan with front buttons for layered winter looks
+FP035,Zip Training Jacket,FitRun,Clothing,Jackets,Men,Black,Polyester,Winter,Sports,2799,24,4.2,341,Zip training jacket with lightweight warmth for gym and outdoor runs
+FP036,Classic Black Belt,LuxeLane,Accessories,Belts,Men,Black,Leather,All Season,Formal,1499,10,4.1,113,Classic leather belt with metal buckle for office and formal outfits

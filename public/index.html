@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fashion Product Recommendation System</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Vercel Python API + ML Recommender</p>
+          <h1>Fashion Product Recommendation System</h1>
+          <p class="lede">
+            Select a fashion product and get similar e-commerce recommendations
+            generated with TF-IDF, one-hot encoding, scaling, and cosine similarity.
+          </p>
+        </div>
+        <a class="github-link" href="https://github.com/yoyostuu/fashion-recommendation-vercel" target="_blank" rel="noreferrer">
+          GitHub
+        </a>
+      </section>
+
+      <section class="metrics-grid" aria-label="Catalog summary">
+        <article>
+          <span>Catalog Size</span>
+          <strong id="catalogSize">--</strong>
+        </article>
+        <article>
+          <span>Average Rating</span>
+          <strong id="averageRating">--</strong>
+        </article>
+        <article>
+          <span>Average Price</span>
+          <strong id="averagePrice">--</strong>
+        </article>
+        <article>
+          <span>Top Category</span>
+          <strong id="topCategory">--</strong>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <aside class="control-panel">
+          <h2>Find Similar Products</h2>
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="All">All categories</option>
+          </select>
+
+          <label for="productSelect">Product</label>
+          <select id="productSelect"></select>
+
+          <label for="topN">Recommendations</label>
+          <input id="topN" type="range" min="5" max="10" value="5" />
+          <output id="topNLabel" for="topN">5 products</output>
+
+          <button id="recommendButton">Get Recommendations</button>
+        </aside>
+
+        <section class="result-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Selected Product</p>
+              <h2 id="selectedName">Loading catalog...</h2>
+            </div>
+            <span id="selectedBadge" class="badge">Model ready</span>
+          </div>
+          <p id="selectedDescription" class="description"></p>
+          <div id="selectedFacts" class="fact-row"></div>
+
+          <div class="section-heading recommendations-heading">
+            <div>
+              <p class="eyebrow">Top Matches</p>
+              <h2>Recommended Products</h2>
+            </div>
+            <span id="modelMetric" class="badge">Cosine similarity</span>
+          </div>
+          <div id="recommendations" class="recommendation-grid"></div>
+        </section>
+      </section>
+
+      <section class="eda-grid">
+        <article class="chart-panel">
+          <h2>Products by Category</h2>
+          <div id="categoryChart" class="bar-chart"></div>
+        </article>
+        <article class="chart-panel">
+          <h2>Usage Occasions</h2>
+          <div id="usageChart" class="bar-chart"></div>
+        </article>
+        <article class="chart-panel wide">
+          <h2>Average Price by Category</h2>
+          <div id="priceChart" class="bar-chart horizontal"></div>
+        </article>
+      </section>
+
+      <section class="explain-panel">
+        <h2>Model Logic</h2>
+        <p>
+          This is a content-based recommender. The Python API cleans the product
+          catalog, engineers business features, converts product text with TF-IDF,
+          converts category labels with one-hot encoding, scales numeric features,
+          and compares every product using cosine similarity.
+        </p>
+        <p>
+          Accuracy is discussed using recommender-style metrics instead of
+          classification accuracy because there is no purchase label. Useful
+          signals include average top-match similarity, response speed, and future
+          real-world metrics like click-through rate and add-to-cart rate.
+        </p>
+      </section>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
